@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070a14">
+<script>document.documentElement.classList.add('js')</script>
+<title>Codex CLI 上手教程 · 零基础也能学会</title>
+<meta name="description" content="OpenAI Codex CLI 快速上手：是什么、怎么安装、3 个核心操作和实战。默认模型 GPT-5.5，数据截至 2026 年 5 月。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1124'/%3E%3Cpath d='M9 11l4 5-4 5M16 21h7' stroke='%231ecb9a' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="codex">
+
+<div class="bg-fx"><span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span></div>
+<div class="bg-noise"></div>
+<div class="progress"></div>
+
+<header class="topbar">
+  <span class="logo" style="background:linear-gradient(135deg,var(--codex-2),var(--codex));">X</span>
+  <span class="tt">Codex CLI</span>
+  <span class="ver">GPT-5.5</span>
+</header>
+
+<main class="wrap">
+
+  <section class="reveal" style="margin-top:28px;">
+    <span class="eyebrow">OpenAI 出品 · 命令行 AI 助手</span>
+    <h1><span class="grad-x">Codex CLI</span><br>麻利的快手</h1>
+    <p class="lead">它最大的特点：<span class="hl">又快又省</span>。同样的活儿，它用的"算力"更省（约省 3 倍），跑得也快，装一行命令立刻能用。</p>
+    <div style="margin-top:14px;">
+      <span class="pill x">出品方 OpenAI</span>
+      <span class="pill x">默认大脑 GPT-5.5</span>
+      <span class="pill x">开源 · Rust</span>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="analogy">
+      <span class="ic">🏃</span>
+      <div>
+        <span class="lab">打个比方</span>
+        <p>它像一位<b>手脚麻利的快手师傅</b>：接活快、出活快、还<b>按件计费很省钱</b>。它默认在一个"隔离的小厨房"里干活，弄不乱你家的真东西，试错很安全。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">三步上手</span>
+    <h2 style="margin-bottom:20px;">怎么用起来</h2>
+
+    <div class="step">
+      <div class="num">1</div>
+      <div class="body">
+        <h3>把它请进你的电脑</h3>
+        <p>打开终端（Mac 用"终端"App；Windows 用 PowerShell），复制粘贴下面这行回车安装。<span class="tiny">（需先装好 Node.js，FAQ 有说明）</span></p>
+        <div class="term" data-copy="npm i -g @openai/codex">
+          <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">终端 — 安装</span></div>
+          <div class="term__body">
+            <div class="ln ln--cmd"><span class="pmt">$ </span><span class="t">npm i -g @openai/codex</span></div>
+            <div class="ln ln--out">正在安装 @openai/codex…</div>
+            <div class="ln ln--out ok">✓ 安装成功</div>
+            <div class="ln ln--out dim">提示：输入 codex doctor 可一键体检环境</div>
+          </div>
+        </div>
+        <p class="tiny">💳 用 ChatGPT 账号（Plus / Pro 等）或 API Key 登录即可，首次运行会提示登录。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <div class="body">
+        <h3>用大白话说需求</h3>
+        <p>输入 <span class="hl">codex</span> 启动对话界面，然后直接说你想做什么。</p>
+        <div class="term" data-copy="codex">
+          <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">终端 — Codex CLI</span></div>
+          <div class="term__body">
+            <div class="ln ln--cmd"><span class="pmt">$ </span><span class="t">codex</span></div>
+            <div class="ln ln--out dim">已登录 · 模型 GPT-5.5 · 请输入需求</div>
+            <div class="ln ln--type"><span class="pmt">› </span><span class="t">帮我写一个抽奖小游戏网页</span></div>
+            <div class="ln ln--out">⚡ 正在生成代码…</div>
+            <div class="ln ln--out ok">✓ 已创建 game.html，可直接打开试玩 🎲</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <div class="body">
+        <h3>换更聪明/更省的脑子</h3>
+        <p>用 <span class="hl">/model</span> 切换大脑：默认 GPT-5.5 最强；想更省可换别的。</p>
+        <div class="term" data-copy="/model">
+          <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">终端 — 切换模型</span></div>
+          <div class="term__body">
+            <div class="ln ln--type"><span class="pmt">› </span><span class="t">/model</span></div>
+            <div class="ln ln--out">请选择大脑：</div>
+            <div class="ln ln--out ok">  ● GPT-5.5　　（最强，默认）</div>
+            <div class="ln ln--out dim">  ○ GPT-5.4</div>
+            <div class="ln ln--out dim">  ○ GPT-5.3-Codex</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">🎁 还有几个亮点</h3>
+      <ul class="clean">
+        <li><b style="color:var(--text)">看图干活</b>：把设计稿或截图丢给它，它能照着做出来。</li>
+        <li><b style="color:var(--text)">能上网查</b>：需要最新资料时，它会自己联网搜索。</li>
+        <li><b style="color:var(--text)">Goal 目标模式</b>：交代一个目标，它能埋头干几小时甚至几天。</li>
+        <li><b style="color:var(--text)">云端跑</b>：可把任务丢到云上跑，结果再拿回本地。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="analogy">
+      <span class="ic">✅</span>
+      <div>
+        <span class="lab">什么人适合用它</span>
+        <p>想<b>快速出活、预算有限</b>、爱折腾脚本和小工具的人。装得快、跑得快、花得少，先拿它练手很合适。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal" style="text-align:center;">
+    <a class="toolcard c" href="claude.html" style="display:inline-block;padding:14px 24px;">
+      <span class="go" style="margin:0;">看看对手 Claude Code 怎么样 <span class="arr">→</span></span>
+    </a>
+  </section>
+
+  <div class="foot"><p>📚 学习用途 · 数据截至 <span class="mono">2026-05</span> · 终端画面为教学模拟</p></div>
+
+</main>
+
+<nav class="tabbar">
+  <a href="index.html"><svg class="ti" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>首页</a>
+  <a href="claude.html"><svg class="ti" viewBox="0 0 24 24"><path d="M12 2l2.3 6.5L21 11l-6.7 2.5L12 20l-2.3-6.5L3 11l6.7-2.5z"/></svg>Claude</a>
+  <a href="codex.html" class="on"><svg class="ti" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l2.5 2L7 14M12.5 14H16"/></svg>Codex</a>
+  <a href="compare.html"><svg class="ti" viewBox="0 0 24 24"><path d="M7 8 3 12l4 4M17 8l4 4-4 4M3 12h18"/></svg>对比</a>
+  <a href="faq.html"><svg class="ti" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.4a2.7 2.7 0 1 1 3.7 2.5c-.8.4-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
+</nav>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

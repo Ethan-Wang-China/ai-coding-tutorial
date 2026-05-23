@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070a14">
+<script>document.documentElement.classList.add('js')</script>
+<title>新手避坑 FAQ · AI 编程工具常见问题</title>
+<meta name="description" content="零基础上手 Claude Code 与 Codex 最常卡住的问题：终端在哪、要花钱吗、会不会弄坏电脑、报错怎么办、中文能用吗。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1124'/%3E%3Cpath d='M9 11l4 5-4 5M16 21h7' stroke='%231ecb9a' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="faq">
+
+<div class="bg-fx"><span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span></div>
+<div class="bg-noise"></div>
+<div class="progress"></div>
+
+<header class="topbar">
+  <span class="logo">?</span>
+  <span class="tt">新手避坑 FAQ</span>
+  <span class="ver">常见问题</span>
+</header>
+
+<main class="wrap">
+
+  <section class="reveal" style="margin-top:28px;">
+    <span class="eyebrow">最容易卡住的地方</span>
+    <h1>新手<span class="grad">避坑</span>问答</h1>
+    <p class="lead">点开每个问题看答案。这些都是零基础最常踩的坑，先看一遍能少走很多弯路。</p>
+  </section>
+
+  <section class="reveal">
+
+    <div class="faq__item">
+      <button class="faq__q">「终端 / 命令行」到底在哪儿打开？</button>
+      <div class="faq__a"><div class="inner">
+        <p><b style="color:var(--text)">Mac</b>：按 <code style="font-family:var(--mono)">⌘ + 空格</code> 打开搜索，输入"终端"或"Terminal"，回车打开那个黑框框。</p>
+        <p><b style="color:var(--text)">Windows</b>：点开始菜单，搜索"PowerShell"，打开它。</p>
+        <p>那个能打字的黑框框，就是你和 AI 程序员对话的"聊天框"。</p>
+      </div></div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__q">完全不会编程，真的能用吗？</button>
+      <div class="faq__a"><div class="inner">
+        <p>能。你只管用<b style="color:var(--text)">大白话</b>说想要什么，比如"帮我做个能记账的网页"。它写的代码看不懂没关系——再说一句"用大白话给我解释一下你刚做了什么"，它就会讲给你听。</p>
+      </div></div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__q">用这些工具要花钱吗？</button>
+      <div class="faq__a"><div class="inner">
+        <p>是的，两个都需要<b style="color:var(--text)">付费订阅</b>才能正常用：Claude Code 需要 Claude 的 Pro / Max 订阅；Codex 需要 ChatGPT 的 Plus（或更高）。</p>
+        <p>价格会变动，<b style="color:var(--text)">具体以各自官网为准</b>。新手建议先订一个、用顺了再考虑另一个。</p>
+      </div></div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__q">它会不会把我电脑弄坏、或删掉我的文件？</button>
+      <div class="faq__a"><div class="inner">
+        <p>正常使用很安全。它们都有<b style="color:var(--text)">"先问你再动手"</b>的机制——遇到可能有风险的操作（比如删文件），会先停下来征求你同意。</p>
+        <p>Codex 还默认在一个<b style="color:var(--text)">隔离的"沙盒"</b>里干活，弄不乱你家真东西。<br>小贴士：新手最好<b style="color:var(--text)">专门建一个文件夹</b>来练手，别在重要资料里直接用。</p>
+      </div></div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__q">屏幕上一堆红字报错，怎么办？</button>
+      <div class="faq__a"><div class="inner">
+        <p>别慌，最简单的办法：把那段<b style="color:var(--text)">报错原文复制下来，直接贴回去给它</b>，说"帮我看看这个错怎么修"，它通常自己就能解决。</p>
+        <p>Codex 还能输入 <code style="font-family:var(--mono);color:var(--codex-2)">codex doctor</code> 给环境做个体检；实在卡住就关掉重开再来一次。</p>
+      </div></div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__q">Codex 安装时提到的「Node.js」是什么？</button>
+      <div class="faq__a"><div class="inner">
+        <p>它是一个<b style="color:var(--text)">基础运行环境</b>，装了它，那行 <code style="font-family:var(--mono);color:var(--codex-2)">npm i -g @openai/codex</code> 命令才能用。</p>
+        <p>去官网 <code style="font-family:var(--mono)">nodejs.org</code> 下载安装包，像装普通软件一样一路下一步装好就行。Claude Code 不需要它。</p>
+      </div></div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__q">能用中文交流吗？</button>
+      <div class="faq__a"><div class="inner">
+        <p>完全可以。直接打中文跟它说就行，它也会用中文回你。</p>
+      </div></div>
+    </div>
+
+    <div class="faq__item">
+      <button class="faq__q">两个工具都要装吗？</button>
+      <div class="faq__a"><div class="inner">
+        <p>不用。<b style="color:var(--text)">先挑一个上手</b>即可——预算紧、想快就先用 Codex；想要稳、做正经项目就先用 Claude Code。熟了之后想对比手感，再装另一个不迟。</p>
+      </div></div>
+    </div>
+
+  </section>
+
+  <section class="reveal" style="text-align:center;">
+    <a class="toolcard x" href="index.html" style="display:inline-block;padding:14px 24px;">
+      <span class="go" style="margin:0;">← 回首页，开始上手</span>
+    </a>
+  </section>
+
+  <div class="foot"><p>📚 学习用途 · 数据截至 <span class="mono">2026-05</span> · 以各工具官网为准</p></div>
+
+</main>
+
+<nav class="tabbar">
+  <a href="index.html"><svg class="ti" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>首页</a>
+  <a href="claude.html"><svg class="ti" viewBox="0 0 24 24"><path d="M12 2l2.3 6.5L21 11l-6.7 2.5L12 20l-2.3-6.5L3 11l6.7-2.5z"/></svg>Claude</a>
+  <a href="codex.html"><svg class="ti" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l2.5 2L7 14M12.5 14H16"/></svg>Codex</a>
+  <a href="compare.html"><svg class="ti" viewBox="0 0 24 24"><path d="M7 8 3 12l4 4M17 8l4 4-4 4M3 12h18"/></svg>对比</a>
+  <a href="faq.html" class="on"><svg class="ti" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.4a2.7 2.7 0 1 1 3.7 2.5c-.8.4-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
+</nav>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

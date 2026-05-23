@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070a14">
+<script>document.documentElement.classList.add('js')</script>
+<title>Claude Code vs Codex 对比 · 我该选哪个？</title>
+<meta name="description" content="Claude Code 与 Codex CLI 2026 全面对比：模型、价格、速度、代码质量与开源。附三问选择测验，帮你选出最适合的工具。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1124'/%3E%3Cpath d='M9 11l4 5-4 5M16 21h7' stroke='%231ecb9a' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="compare">
+
+<div class="bg-fx"><span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span></div>
+<div class="bg-noise"></div>
+<div class="progress"></div>
+
+<header class="topbar">
+  <span class="logo">VS</span>
+  <span class="tt">对比 & 怎么选</span>
+  <span class="ver">2026 · 最新</span>
+</header>
+
+<main class="wrap">
+
+  <section class="reveal" style="margin-top:28px;">
+    <span class="eyebrow">一图看懂区别</span>
+    <h1><span class="grad-c">Claude</span> 还是 <span class="grad-x">Codex</span>？</h1>
+    <p class="lead">一个是<b class="hl">沉稳老师傅</b>，一个是<b class="hl">麻利快手</b>。下面带你看同一个任务两边怎么干、硬指标差在哪，最后做个小测验帮你选。</p>
+  </section>
+
+  <!-- 同任务两种做法 -->
+  <section class="reveal">
+    <h2 style="margin-bottom:4px;">同一个任务，两种干法</h2>
+    <p class="tiny" style="margin-bottom:6px;">任务：「做一个待办清单网页」。切换看两边各自怎么做（点 ▶ 运行看过程）</p>
+    <div class="seg" data-seg>
+      <button class="c on" data-target="demo-c">🧱 Claude Code</button>
+      <button class="x" data-target="demo-x">⚡ Codex</button>
+    </div>
+
+    <div class="swap on" id="demo-c">
+      <div class="term c" data-copy="claude">
+        <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">Claude Code · 稳扎稳打</span></div>
+        <div class="term__body">
+          <div class="ln ln--type c"><span class="pmt">› </span><span class="t">做一个待办清单网页</span></div>
+          <div class="ln ln--out">📖 先理解你已有的文件和风格…</div>
+          <div class="ln ln--out">📝 列出计划：3 步，请你确认</div>
+          <div class="ln ln--out ok">✓ 按计划完成，代码整洁、带注释</div>
+          <div class="ln ln--out dim">用时稍长，但结构清晰、好维护</div>
+        </div>
+      </div>
+      <p class="tiny" style="text-align:center;color:var(--claude-2)">特点：先想清楚再动手，结果稳。</p>
+    </div>
+
+    <div class="swap" id="demo-x">
+      <div class="term" data-copy="codex">
+        <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">Codex · 快速出活</span></div>
+        <div class="term__body">
+          <div class="ln ln--type"><span class="pmt">› </span><span class="t">做一个待办清单网页</span></div>
+          <div class="ln ln--out">⚡ 直接开干…</div>
+          <div class="ln ln--out ok">✓ 几秒搞定，已生成 todo.html</div>
+          <div class="ln ln--out dim">省 token、速度快，先跑起来再说</div>
+        </div>
+      </div>
+      <p class="tiny" style="text-align:center;color:var(--codex-2)">特点：快、省钱，先有再优化。</p>
+    </div>
+  </section>
+
+  <!-- 对照表 -->
+  <section class="reveal">
+    <h2 style="margin-bottom:14px;">硬指标对照</h2>
+    <div class="cmp">
+      <div class="cmp__row cmp__head"><div class="k">　</div><div class="vc">Claude Code</div><div class="vx">Codex CLI</div></div>
+      <div class="cmp__row"><div class="k">出品方</div><div class="vc">Anthropic</div><div class="vx">OpenAI</div></div>
+      <div class="cmp__row"><div class="k">默认大脑</div><div class="vc">Opus 4.7</div><div class="vx">GPT-5.5</div></div>
+      <div class="cmp__row"><div class="k">最大特点</div><div class="vc">质量稳·通盘理解</div><div class="vx">快·省钱</div></div>
+      <div class="cmp__row"><div class="k">代码质量<br>盲测胜率</div><div class="vc win">67%</div><div class="vx">25%</div></div>
+      <div class="cmp__row"><div class="k">终端任务<br>得分</div><div class="vc">65%</div><div class="vx win">77%</div></div>
+      <div class="cmp__row"><div class="k">省钱程度</div><div class="vc">一般</div><div class="vx win">更省 ~3×</div></div>
+      <div class="cmp__row"><div class="k">开源</div><div class="vc">否（闭源）</div><div class="vx win">是（Rust）</div></div>
+      <div class="cmp__row"><div class="k">默认在哪干</div><div class="vc">本地电脑</div><div class="vx">云沙盒（更安全）</div></div>
+      <div class="cmp__row"><div class="k">怎么装</div><div class="vc">curl 脚本</div><div class="vx">npm 一行</div></div>
+      <div class="cmp__row"><div class="k">要啥账号</div><div class="vc">Claude Pro/Max</div><div class="vx">ChatGPT Plus 起</div></div>
+    </div>
+    <p class="tiny" style="margin-top:8px;">✦ = 该项更占优。数据来源：2026 年公开评测综合，仅供参考。</p>
+  </section>
+
+  <!-- 测验 -->
+  <section class="reveal">
+    <span class="eyebrow">三问帮你选</span>
+    <h2 style="margin-bottom:6px;">花 20 秒，测一测</h2>
+    <p class="tiny" style="margin-bottom:14px;">每题点一个，三题答完自动出建议。</p>
+
+    <div class="card quiz" data-quiz>
+      <div class="q-block" data-q style="margin-bottom:22px;">
+        <div class="q">1. 你打算做的东西，更像哪种？</div>
+        <div class="opts">
+          <button class="opt" data-pick="c">改一个已有的、比较大的项目</button>
+          <button class="opt" data-pick="x">从零做个小工具 / 小网页</button>
+        </div>
+      </div>
+      <div class="q-block" data-q style="margin-bottom:22px;">
+        <div class="q">2. 你更在意什么？</div>
+        <div class="opts">
+          <button class="opt" data-pick="c">结果稳、质量高，慢一点没关系</button>
+          <button class="opt" data-pick="x">又快又省，先跑起来再说</button>
+        </div>
+      </div>
+      <div class="q-block" data-q>
+        <div class="q">3. 关于花钱，你的态度是？</div>
+        <div class="opts">
+          <button class="opt" data-pick="c">为了质量，愿意多付一点</button>
+          <button class="opt" data-pick="x">能省则省，预算有限</button>
+        </div>
+      </div>
+
+      <div class="result" data-result>
+        <div class="lab">给你的建议</div>
+        <div class="big" data-rectext></div>
+        <p data-recdesc></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结论 -->
+  <section class="reveal">
+    <div class="analogy">
+      <span class="ic">💡</span>
+      <div>
+        <span class="lab">老手的真心话</span>
+        <p>其实<b>2026 年最厉害的人两个都用</b>：要快要省、写脚本 → 用 Codex；改大项目、要结果稳 → 用 Claude Code。新手不必纠结，<b>先挑一个上手</b>，用顺了再装另一个对比。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot"><p>📚 学习用途 · 数据截至 <span class="mono">2026-05</span></p></div>
+
+</main>
+
+<nav class="tabbar">
+  <a href="index.html"><svg class="ti" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>首页</a>
+  <a href="claude.html"><svg class="ti" viewBox="0 0 24 24"><path d="M12 2l2.3 6.5L21 11l-6.7 2.5L12 20l-2.3-6.5L3 11l6.7-2.5z"/></svg>Claude</a>
+  <a href="codex.html"><svg class="ti" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l2.5 2L7 14M12.5 14H16"/></svg>Codex</a>
+  <a href="compare.html" class="on"><svg class="ti" viewBox="0 0 24 24"><path d="M7 8 3 12l4 4M17 8l4 4-4 4M3 12h18"/></svg>对比</a>
+  <a href="faq.html"><svg class="ti" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.4a2.7 2.7 0 1 1 3.7 2.5c-.8.4-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
+</nav>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

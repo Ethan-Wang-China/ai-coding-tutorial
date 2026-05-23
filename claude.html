@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070a14">
+<script>document.documentElement.classList.add('js')</script>
+<title>Claude Code 上手教程 · 零基础也能学会</title>
+<meta name="description" content="Claude Code 快速上手：是什么、怎么安装、3 个核心操作和一个实战场景。默认模型 Opus 4.7，数据截至 2026 年 5 月。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1124'/%3E%3Cpath d='M9 11l4 5-4 5M16 21h7' stroke='%231ecb9a' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="claude">
+
+<div class="bg-fx"><span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span></div>
+<div class="bg-noise"></div>
+<div class="progress"></div>
+
+<header class="topbar">
+  <span class="logo" style="background:linear-gradient(135deg,var(--claude-2),var(--claude));">C</span>
+  <span class="tt">Claude Code</span>
+  <span class="ver">v2.1.150</span>
+</header>
+
+<main class="wrap">
+
+  <section class="reveal" style="margin-top:28px;">
+    <span class="eyebrow" style="color:var(--claude-2);">Anthropic 出品 · 命令行 AI 助手</span>
+    <h1><span class="grad-c">Claude Code</span><br>沉稳的老师傅</h1>
+    <p class="lead">它最大的特点：<span class="hl">动手前先把整个项目读懂</span>，再下笔。所以做出来的东西更稳、更靠谱，公认代码质量更高。</p>
+    <div style="margin-top:14px;">
+      <span class="pill c">出品方 Anthropic</span>
+      <span class="pill c">默认大脑 Opus 4.7</span>
+      <span class="pill c">最新 v2.1.150</span>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="analogy c">
+      <span class="ic">👷</span>
+      <div>
+        <span class="lab">打个比方</span>
+        <p>它像一位<b>装修老师傅</b>：动工前先把你家整套图纸看一遍，搞清楚哪根管线连着哪儿，再动手。慢一点点，但很少返工、很少帮你"改坏"。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 步骤 -->
+  <section class="reveal">
+    <span class="eyebrow" style="color:var(--claude-2);">三步上手</span>
+    <h2 style="margin-bottom:20px;">怎么用起来</h2>
+
+    <div class="step c">
+      <div class="num">1</div>
+      <div class="body">
+        <h3>把它请进你的电脑</h3>
+        <p>打开"终端"（Mac 自带"终端"App；Windows 用 PowerShell），把下面这行<b>复制粘贴</b>进去回车，等它装完就行。</p>
+        <div class="term c" data-copy="curl -fsSL https://claude.ai/install.sh | bash">
+          <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">终端 — 安装</span></div>
+          <div class="term__body">
+            <div class="ln ln--cmd c"><span class="pmt">$ </span><span class="t">curl -fsSL https://claude.ai/install.sh | bash</span></div>
+            <div class="ln ln--out">正在下载 Claude Code…</div>
+            <div class="ln ln--out ok">✓ 安装完成（v2.1.150）</div>
+            <div class="ln ln--out dim">提示：以后想更新，输入 claude update 即可</div>
+          </div>
+        </div>
+        <p class="tiny">💳 需要一个 Claude 账号（Pro 或 Max 订阅）才能登录使用。</p>
+      </div>
+    </div>
+
+    <div class="step c">
+      <div class="num">2</div>
+      <div class="body">
+        <h3>用大白话说需求</h3>
+        <p>在终端输入 <span class="hl">claude</span> 启动，然后像聊天一样说出你想要什么。它会先读懂你的项目，再动手。</p>
+        <div class="term c" data-copy="claude">
+          <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">终端 — Claude Code</span></div>
+          <div class="term__body">
+            <div class="ln ln--cmd c"><span class="pmt">$ </span><span class="t">claude</span></div>
+            <div class="ln ln--out dim">已就绪，请说出你的需求</div>
+            <div class="ln ln--type c"><span class="pmt">› </span><span class="t">帮我把这个文件夹做成一个个人简历网页</span></div>
+            <div class="ln ln--out">📖 正在阅读项目文件，理解结构…</div>
+            <div class="ln ln--out">📝 已规划：新建 index.html、style.css 两个文件</div>
+            <div class="ln ln--out ok">✓ 完成，浏览器预览已打开</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step c">
+      <div class="num">3</div>
+      <div class="body">
+        <h3>交给它"自己干"——Goal 模式</h3>
+        <p>用 <span class="hl">/goal</span> 给它定个目标，它会一直干到把事办成，中间不用你盯着。</p>
+        <div class="term c" data-copy="/goal 把网站所有按钮改成圆角并修复报错">
+          <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">终端 — Goal 模式</span></div>
+          <div class="term__body">
+            <div class="ln ln--type c"><span class="pmt">› </span><span class="t">/goal 把网站所有按钮改成圆角并修复报错</span></div>
+            <div class="ln ln--out warn">🎯 目标已设定，开始持续工作…</div>
+            <div class="ln ln--out">✏️ 已修改 6 处样式</div>
+            <div class="ln ln--out">🐛 发现并修复 1 个报错</div>
+            <div class="ln ln--out ok">✓ 目标达成，全部检查通过</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 还能做什么 -->
+  <section class="reveal">
+    <div class="card">
+      <h3 style="margin-bottom:10px;">🎁 还有几个好用的</h3>
+      <ul class="clean c">
+        <li><b style="color:var(--text)">换脑子</b>：输入 <code style="font-family:var(--mono);color:var(--claude-2)">/model</code> 可在 Opus 4.7 / Sonnet 4.6 / Haiku 4.5 之间切换——重活用强的，小事用便宜的。</li>
+        <li><b style="color:var(--text)">先看计划再动手</b>：它会先把要改的地方列给你看，你点头它才动，不怕乱改。</li>
+        <li><b style="color:var(--text)">云端找 Bug</b>：<code style="font-family:var(--mono);color:var(--claude-2)">/ultrareview</code> 派一队 AI 在云端帮你审查代码、挑毛病。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 适合谁 -->
+  <section class="reveal">
+    <div class="analogy c">
+      <span class="ic">✅</span>
+      <div>
+        <span class="lab">什么人适合用它</span>
+        <p>想做<b>复杂或重要</b>的东西、改动牵扯很多文件、最看重<b>结果稳不返工</b>的人。慢一点没关系，要的是靠谱。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal" style="text-align:center;">
+    <a class="toolcard x" href="codex.html" style="display:inline-block;padding:14px 24px;">
+      <span class="go" style="margin:0;">看看对手 Codex 怎么样 <span class="arr">→</span></span>
+    </a>
+  </section>
+
+  <div class="foot"><p>📚 学习用途 · 数据截至 <span class="mono">2026-05</span> · 终端画面为教学模拟</p></div>
+
+</main>
+
+<nav class="tabbar">
+  <a href="index.html"><svg class="ti" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>首页</a>
+  <a href="claude.html" class="on"><svg class="ti" viewBox="0 0 24 24"><path d="M12 2l2.3 6.5L21 11l-6.7 2.5L12 20l-2.3-6.5L3 11l6.7-2.5z"/></svg>Claude</a>
+  <a href="codex.html"><svg class="ti" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l2.5 2L7 14M12.5 14H16"/></svg>Codex</a>
+  <a href="compare.html"><svg class="ti" viewBox="0 0 24 24"><path d="M7 8 3 12l4 4M17 8l4 4-4 4M3 12h18"/></svg>对比</a>
+  <a href="faq.html"><svg class="ti" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.4a2.7 2.7 0 1 1 3.7 2.5c-.8.4-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
+</nav>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

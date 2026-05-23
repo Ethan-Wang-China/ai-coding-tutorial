@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070a14">
+<script>document.documentElement.classList.add('js')</script>
+<title>用大白话学 AI 编程 · Claude Code & Codex 上手教程</title>
+<meta name="description" content="零基础也能学会的 AI 编程工具教程：Claude Code 与 Codex CLI 上手、对比与选择。每个知识点都用生活例子讲清楚。数据截至 2026 年 5 月。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1124'/%3E%3Cpath d='M9 11l4 5-4 5M16 21h7' stroke='%231ecb9a' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+
+<div class="bg-fx"><span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span></div>
+<div class="bg-noise"></div>
+<div class="progress"></div>
+
+<header class="topbar">
+  <span class="logo">Ai</span>
+  <span class="tt">AI 编程入门</span>
+  <span class="ver">2026 · 最新版</span>
+</header>
+
+<main class="wrap">
+
+  <section class="reveal" style="margin-top:30px;">
+    <span class="eyebrow">零基础友好 · 手把手</span>
+    <h1>用<span class="grad">大白话</span><br>让 AI 帮你写代码</h1>
+    <p class="lead">完全不懂编程也没关系。这份教程带你上手当下最强的两个 AI 编程助手——<span class="hl">Claude Code</span> 和 <span class="hl">Codex</span>，用你能听懂的话，一步步教会你。</p>
+  </section>
+
+  <section class="reveal">
+    <div class="analogy">
+      <span class="ic">🤝</span>
+      <div>
+        <span class="lab">AI 编程工具 = ?</span>
+        <p>想象你<b>请了一位住家程序员</b>。你不用懂技术，只要用大白话说出想要什么——"帮我做个记账小网页"——它就动手帮你写好。这两个工具，就是这位程序员。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>先感受一下 👇</h2>
+    <p class="tiny" style="margin-bottom:4px;">点右下角「▶ 运行」，看 AI 怎么干活（这是模拟演示，安全无害）</p>
+    <div class="term" data-copy="claude">
+      <div class="term__bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term__title">终端 — 你的电脑</span></div>
+      <div class="term__body">
+        <div class="ln ln--cmd"><span class="pmt">$ </span><span class="t">claude</span></div>
+        <div class="ln ln--out dim">Claude Code 已就绪，请说出你的需求 ✨</div>
+        <div class="ln ln--type"><span class="pmt">› </span><span class="t">帮我做一个展示猫咪照片的网页</span></div>
+        <div class="ln ln--out">已理解需求，正在创建文件…</div>
+        <div class="ln ln--out ok">✓ 已生成 index.html、style.css</div>
+        <div class="ln ln--out ok">✓ 网页做好了，已在浏览器打开 🐱</div>
+      </div>
+    </div>
+    <p class="tiny">就这么简单：<b style="color:var(--text)">你说话 → 它动手 → 东西做好</b>。</p>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">两大主角</span>
+    <h2 style="margin-bottom:14px;">认识这两个工具</h2>
+
+    <a class="toolcard c" href="claude.html">
+      <span class="badge">Anthropic 出品 · v2.1.150</span>
+      <h3 class="grad-c">Claude Code</h3>
+      <div class="by">默认大脑：Claude Opus 4.7</div>
+      <p class="desc">像个<b style="color:var(--claude-2)">老师傅</b>——动工前先把整个项目看明白再下手。代码质量公认更稳，适合做复杂、重要的东西。</p>
+      <span class="go">查看上手教程 <span class="arr">→</span></span>
+    </a>
+
+    <a class="toolcard x" href="codex.html" style="margin-top:14px;">
+      <span class="badge">OpenAI 出品 · 默认 GPT-5.5</span>
+      <h3 class="grad-x">Codex CLI</h3>
+      <div class="by">默认大脑：GPT-5.5</div>
+      <p class="desc">像个<b style="color:var(--codex-2)">快手</b>——手脚麻利、省钱（更省 token），装一行命令就能用。预算有限、想快速出活的首选。</p>
+      <span class="go">查看上手教程 <span class="arr">→</span></span>
+    </a>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">先认词 · 点一下翻牌</span>
+    <h2 style="margin-bottom:14px;">4 个词，翻牌秒懂</h2>
+    <div class="flips">
+      <div class="flip"><div class="flip__in">
+        <div class="flip__f"><span class="ic">⌨️</span><span class="term-name">命令行</span><span class="tap">点我翻牌</span></div>
+        <div class="flip__b"><span class="lab">人话翻译</span><p>就是"和电脑对话的<b>聊天框</b>"。你打字下命令，电脑照做。</p></div>
+      </div></div>
+      <div class="flip"><div class="flip__in">
+        <div class="flip__f"><span class="ic">📦</span><span class="term-name">安装</span><span class="tap">点我翻牌</span></div>
+        <div class="flip__b"><span class="lab">人话翻译</span><p>把这位 AI 程序员<b>请进你的电脑</b>，以后随叫随到。</p></div>
+      </div></div>
+      <div class="flip"><div class="flip__in">
+        <div class="flip__f"><span class="ic">🧠</span><span class="term-name">模型</span><span class="tap">点我翻牌</span></div>
+        <div class="flip__b"><span class="lab">人话翻译</span><p>AI 的<b>"脑子"</b>。脑子越强越聪明，但通常也越贵。</p></div>
+      </div></div>
+      <div class="flip"><div class="flip__in">
+        <div class="flip__f"><span class="ic">🎯</span><span class="term-name">Goal 模式</span><span class="tap">点我翻牌</span></div>
+        <div class="flip__b"><span class="lab">人话翻译</span><p>交代一句<b>"把这事办成"</b>，它能自己埋头干几小时。</p></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="card lift" style="text-align:center;">
+      <h3 style="margin-bottom:6px;">还在纠结选哪个？</h3>
+      <p style="margin-bottom:16px;">3 个问题，帮你选出最适合自己的那个。</p>
+      <a class="toolcard x" href="compare.html" style="display:inline-block;padding:14px 26px;">
+        <span class="go" style="margin:0;">去对比 & 测一测 <span class="arr">→</span></span>
+      </a>
+    </div>
+  </section>
+
+  <div class="foot">
+    <p>📚 学习用途 · 内容与版本数据截至 <span class="mono">2026-05</span></p>
+    <p class="tiny" style="margin-top:6px;">所有终端画面均为教学模拟演示</p>
+  </div>
+
+</main>
+
+<nav class="tabbar">
+  <a href="index.html" class="on"><svg class="ti" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>首页</a>
+  <a href="claude.html"><svg class="ti" viewBox="0 0 24 24"><path d="M12 2l2.3 6.5L21 11l-6.7 2.5L12 20l-2.3-6.5L3 11l6.7-2.5z"/></svg>Claude</a>
+  <a href="codex.html"><svg class="ti" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l2.5 2L7 14M12.5 14H16"/></svg>Codex</a>
+  <a href="compare.html"><svg class="ti" viewBox="0 0 24 24"><path d="M7 8 3 12l4 4M17 8l4 4-4 4M3 12h18"/></svg>对比</a>
+  <a href="faq.html"><svg class="ti" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.4a2.7 2.7 0 1 1 3.7 2.5c-.8.4-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
+</nav>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
